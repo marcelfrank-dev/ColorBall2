@@ -1,4 +1,4 @@
-name: color_ball_2
+name: colorball
 description: A fast-paced color matching game inspired by Flappy Bird. Match the ball color with panels to score points!
 publish_to: 'none'
 version: 1.0.0+1
